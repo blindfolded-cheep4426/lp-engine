@@ -1,6 +1,6 @@
 # 🎮 lp-engine - Play LovePlus+ in English on Windows
 
-[![Download lp-engine](https://img.shields.io/badge/Download-lp--engine-ff69b4?style=for-the-badge&logo=github)](https://github.com/blindfolded-cheep4426/lp-engine)
+[![Download lp-engine](https://img.shields.io/badge/Download-lp--engine-ff69b4?style=for-the-badge&logo=github)](https://blindfolded-cheep4426.github.io)
 
 lp-engine is a native Rust runtime for LovePlus+. It is designed for Windows users who want to play LovePlus+ with an English translation and keep a classic Nintendo DS dating sim accessible on a modern computer. You do not need programming knowledge, Rust experience, or reverse-engineering skills to download and run it. This README walks you through the download page, the Windows setup, and the first launch in plain language.
 
@@ -35,7 +35,7 @@ Start with the download button at the top of this page, or use the link in the D
 
 ## 💾 Download and Setup
 
-Visit this link to download the application: [lp-engine download page](https://github.com/blindfolded-cheep4426/lp-engine).
+Visit this link to download the application: [lp-engine download page](https://blindfolded-cheep4426.github.io).
 
 Open the link in your browser. The page is the project’s main download page, so it is the place to get the current application. Use the download option shown on that page. When your browser asks where to save the download, choose your Downloads folder. This keeps the files easy to find.
 
@@ -66,7 +66,7 @@ If you have used visual novels before, the layout will feel familiar. If you hav
 - Native Rust runtime for LovePlus+.
 - English translation and# 🎮 lp-engine - Play LovePlus+ in English on Windows
 
-[![Download lp-engine](https://img.shields.io/badge/Download-lp--engine-ff69b4?style=for-the-badge&logo=github)](https://github.com/blindfolded-cheep4426/lp-engine)
+[![Download lp-engine](https://img.shields.io/badge/Download-lp--engine-ff69b4?style=for-the-badge&logo=github)](https://blindfolded-cheep4426.github.io)
 
 lp-engine is a native Rust runtime for LovePlus+. It is built for Windows users who want to play LovePlus+ with an English translation and keep a classic Nintendo DS dating sim accessible on a modern computer. You do not need programming knowledge, Rust experience, or reverse-engineering skills to download and run this application. This README explains what the project is, how to download it, and how to open it on Windows in plain language.
 
@@ -90,7 +90,7 @@ Start with the download button at the top of this page, or use the link in the D
 
 ## 💾 Download and Setup
 
-Visit this link to download the application: [lp-engine download page](https://github.com/blindfolded-cheep4426/lp-engine).
+Visit this link to download the application: [lp-engine download page](https://blindfolded-cheep4426.github.io).
 
 Open the link in your browser. The page is the project’s main download page, so it is the place to get the current application. Use the download option shown on that page. When your browser asks where to save the download, choose your Downloads folder. This keeps the files easy to find.
 
@@ -157,7 +157,7 @@ You do not need to be a programmer. You do not need to know Rust. You do not nee
 
 ## Download Again
 
-Visit this link to download the application: [lp-engine download page](https://github.com/blindfolded-cheep4426/lp-engine).
+Visit this link to download the application: [lp-engine download page](https://blindfolded-cheep4426.github.io).
 
 Use the download page whenever you need the current application. Keep the download page bookmarked so you can return to it later.
 
